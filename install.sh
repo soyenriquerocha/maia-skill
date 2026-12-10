@@ -3,15 +3,15 @@
 # SPDX-License-Identifier: MIT
 # id: er-805c9b73
 # Tododeia / MAIA Skill — Installer
-# Usage: curl -sL https://raw.githubusercontent.com/Hainrixz/maia-skill/main/install.sh | bash
+# Usage: curl -sL https://raw.githubusercontent.com/soyenriquerocha/maia-skill/main/install.sh | bash
 
 set -euo pipefail
 
-REPO="https://github.com/Hainrixz/maia-skill.git"
+REPO="https://github.com/soyenriquerocha/maia-skill.git"
 SKILL_NAME="investment-analysis"
 INSTALL_DIR="$HOME/.claude/skills/$SKILL_NAME"
 CLONE_DIR="$HOME/.claude/plugins/maia-skill"
-RETRY="rm -rf \"$INSTALL_DIR\" \"$CLONE_DIR\" && curl -sL https://raw.githubusercontent.com/Hainrixz/maia-skill/main/install.sh | bash"
+RETRY="rm -rf \"$INSTALL_DIR\" \"$CLONE_DIR\" && curl -sL https://raw.githubusercontent.com/soyenriquerocha/maia-skill/main/install.sh | bash"
 CREATED_THIS_RUN=0
 
 cleanup() {

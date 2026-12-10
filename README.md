@@ -20,7 +20,7 @@
   <img alt="EN / ES bilingual" src="https://img.shields.io/badge/EN%20%2F%20ES-bilingual-111111">
 </p>
 
-<p align="center"><strong><a href="#espanol">Leer en Español ↓</a></strong> · by tododeia · <a href="https://github.com/Hainrixz">@soyenriquerocha</a></p>
+<p align="center"><strong><a href="#espanol">Leer en Español ↓</a></strong> · by tododeia · <a href="https://github.com/soyenriquerocha">@soyenriquerocha</a></p>
 
 ---
 
@@ -124,7 +124,7 @@ MAIA is a **Claude Code skill** — a reusable prompt-and-tooling package that e
 ### Option A: One-liner (fastest)
 
 ```bash
-curl -sL https://raw.githubusercontent.com/Hainrixz/maia-skill/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/soyenriquerocha/maia-skill/main/install.sh | bash
 ```
 
 This clones the repo, symlinks the skill into Claude Code, and installs dashboard dependencies automatically.
@@ -132,14 +132,14 @@ This clones the repo, symlinks the skill into Claude Code, and installs dashboar
 ### Option B: Claude Code plugin
 
 ```bash
-claude plugin install Hainrixz/maia-skill
+claude plugin install soyenriquerocha/maia-skill
 ```
 
 ### Option C: Manual setup
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Hainrixz/maia-skill.git
+git clone https://github.com/soyenriquerocha/maia-skill.git
 
 # 2. Symlink skill into Claude Code
 mkdir -p ~/.claude/skills
@@ -265,7 +265,7 @@ Before the report renders, the dashboard shows a one-time acknowledgment ("this 
   Cinco agentes de IA especializados investigan crypto, acciones, forex y materias primas en paralelo, se adaptan a tu perfil de riesgo y renderizan un dashboard interactivo y bilingue — <em>analisis educativo, no asesoria financiera.</em>
 </p>
 
-<p align="center"><strong><a href="#top">Read in English ↑</a></strong> · por tododeia · <a href="https://github.com/Hainrixz">@soyenriquerocha</a></p>
+<p align="center"><strong><a href="#top">Read in English ↑</a></strong> · por tododeia · <a href="https://github.com/soyenriquerocha">@soyenriquerocha</a></p>
 
 ---
 
@@ -369,7 +369,7 @@ MAIA es un **skill de Claude Code** — un paquete reutilizable de prompts y her
 ### Opcion A: Una sola linea (la mas rapida)
 
 ```bash
-curl -sL https://raw.githubusercontent.com/Hainrixz/maia-skill/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/soyenriquerocha/maia-skill/main/install.sh | bash
 ```
 
 Esto clona el repo, enlaza el skill a Claude Code e instala las dependencias del dashboard automaticamente.
@@ -377,14 +377,14 @@ Esto clona el repo, enlaza el skill a Claude Code e instala las dependencias del
 ### Opcion B: Plugin de Claude Code
 
 ```bash
-claude plugin install Hainrixz/maia-skill
+claude plugin install soyenriquerocha/maia-skill
 ```
 
 ### Opcion C: Configuracion manual
 
 ```bash
 # 1. Clonar el repo
-git clone https://github.com/Hainrixz/maia-skill.git
+git clone https://github.com/soyenriquerocha/maia-skill.git
 
 # 2. Enlazar el skill en Claude Code
 mkdir -p ~/.claude/skills
